@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../area_detection"
+		},
+		{
+			"path": "../Image Stitching"
+		},
+		{
+			"path": "../count_trees"
+		},
+		{
+			"path": "../Count_new"
+		}
+	]
+}
